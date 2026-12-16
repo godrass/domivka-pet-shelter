@@ -1,0 +1,146 @@
+:root {
+  --brand-300: #E9B98F;
+  --brand-350: #DDA77F;
+  --brand-450: #C98F65;
+  --brand-500: #8A6445;
+  --brand-600: #8A5A3C;
+  --brand-700: #6B4229;
+
+  --charcoal-600: #40352B;
+  --charcoal-700: #332A22;
+  --charcoal-800: #262019;
+  --charcoal-850: #211B17;
+  --charcoal-900: #1C1714;
+  --charcoal-950: #14100D;
+
+  --neutral-0: #FFFFFF;
+  --neutral-50: #FAF6F1;
+  --neutral-100: #F1E6DA;
+  --neutral-150: #EAD9C8;
+  --neutral-200: #E3D3C2;
+  --neutral-500: #7D6B5E;
+  --neutral-900: #2B1D14;
+
+  --warm-100: #EDE3D8;
+  --warm-300: #B3A494;
+
+  --red-50: #FDF1EE;
+  --red-300: #E88A78;
+  --red-600: #B3422F;
+  --red-900: #3A211C;
+
+  --overlay-black-55: rgb(0 0 0 / 55%);
+  --overlay-black-65: rgb(0 0 0 / 65%);
+
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-64: 64px;
+  --space-80: 80px;
+
+  --radius-10: 10px;
+  --radius-12: 12px;
+  --radius-14: 14px;
+  --radius-20: 20px;
+  --radius-24: 24px;
+  --radius-full: 999px;
+}
+
+/* Семантика, СТ*/
+:root {
+  color-scheme: light;
+
+  --accent-primary: var(--brand-600);
+  --accent-hover: var(--brand-700);
+
+  --bg-page: var(--neutral-0);
+  --bg-surface: var(--neutral-0);
+  --bg-subtle: var(--neutral-50);
+  --bg-muted: var(--neutral-100);
+  --bg-error: var(--red-50);
+  --bg-footer: var(--brand-700);
+
+  --border-default: var(--neutral-200);
+  --border-active: var(--brand-300);
+  --border-focus: var(--brand-600);
+
+  --text-primary: var(--neutral-900);
+  --text-secondary: var(--neutral-500);
+  --text-on-accent: var(--neutral-0);
+  --text-on-footer: var(--neutral-150);
+  --text-on-footer-strong: var(--neutral-0);
+
+  --status-error: var(--red-600);
+  --status-success: var(--brand-600);
+
+  --overlay-scrim: var(--overlay-black-55);
+}
+
+/* ТТ */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --accent-primary: var(--brand-450);
+  --accent-hover: var(--brand-350);
+
+  --bg-page: var(--charcoal-900);
+  --bg-surface: var(--charcoal-800);
+  --bg-subtle: var(--charcoal-850);
+  --bg-muted: var(--charcoal-700);
+  --bg-error: var(--red-900);
+  --bg-footer: var(--charcoal-950);
+
+  --border-default: var(--charcoal-600);
+  --border-active: var(--brand-500);
+  --border-focus: var(--brand-450);
+
+  --text-primary: var(--warm-100);
+  --text-secondary: var(--warm-300);
+  --text-on-accent: var(--charcoal-900);
+  --text-on-footer: var(--warm-300);
+  --text-on-footer-strong: var(--warm-100);
+
+  --status-error: var(--red-300);
+  --status-success: var(--brand-450);
+
+  --overlay-scrim: var(--overlay-black-65);
+}
+
+/* Короч токени компонентів */
+:root {
+  --button-group-gap: var(--space-16);
+  --button-padding-x: 28px;
+  --button-padding-y: 14px;
+  --button-sm-padding-x: 18px;
+  --button-sm-padding-y: 10px;
+  --button-radius: var(--radius-12);
+  --button-primary-bg: var(--accent-primary);
+  --button-primary-bg-hover: var(--accent-hover);
+  --button-primary-text: var(--text-on-accent);
+  --button-secondary-bg: var(--bg-surface);
+  --button-secondary-bg-hover: var(--bg-muted);
+  --button-secondary-text: var(--accent-primary);
+
+  --card-bg: var(--bg-surface);
+  --card-border: var(--border-default);
+  --card-border-width: 1px;
+  --card-image-height: 200px;
+  --card-padding: 20px;
+  --card-radius: var(--radius-20);
+
+  --nav-height: 80px;
+  --nav-padding-x: var(--space-80);
+  --nav-border: var(--bg-muted);
+  --nav-border-width: 2px;
+  --nav-link: var(--text-secondary);
+  --nav-link-active: var(--accent-primary);
+
+  --step-bg: var(--bg-muted);
+  --step-badge-bg: var(--accent-primary);
+  --step-badge-text: var(--text-on-accent);
+
+  --tab-underline-width: 3px;
+}
