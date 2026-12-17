@@ -2,7 +2,7 @@
 
 Сервіс підбору кота з притулку. Це перша частина роботи: токени, компоненти, шапка й головна сторінка.
 
-**Макет у Figma:** [https://www.figma.com/design/cJT4tNDyBRWLxctJY92Kxf/lab4?node-id=1-3&t=N1LKxU0CXTV738CP-1]
+**Макет у Figma:** [Відкрити файл lab4] (https://www.figma.com/design/cJT4tNDyBRWLxctJY92Kxf/lab4?node-id=1-3&t=N1LKxU0CXTV738CP-1)
 ## Запуск
 
 ```bash
