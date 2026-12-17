@@ -8,8 +8,10 @@ export default function App() {
       <Hero />
       <HowItWorks />
       <PopularCats />
+      <TestCta />
     </>
   );
 }
 import { HowItWorks } from './features/how-it-works/HowItWorks';
 import { PopularCats } from './features/popular-cats/PopularCats';
+import { TestCta } from './features/test-cta/TestCta';
