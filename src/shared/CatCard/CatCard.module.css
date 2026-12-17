@@ -1,0 +1,25 @@
+.card {
+  overflow: hidden;
+  background: var(--card-bg);
+  border: var(--card-border-width) solid var(--card-border);
+  border-radius: var(--radius-12);
+}
+.image {
+  display: block;
+  width: 100%;
+  height: var(--card-image-height);
+  object-fit: cover;
+  background: var(--bg-muted);
+}
+.body { padding: var(--space-16); }
+.tag {
+  display: inline-block;
+  padding: 0 var(--space-16);
+  background: var(--bg-muted);
+  border-radius: var(--radius-full);
+  color: var(--accent-hover);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+}
+.name { margin: var(--space-4) 0 0; font-size: var(--font-size-h3); }
+.info { margin: 0 0 var(--space-24); font-size: var(--font-size-sm); color: var(--text-secondary); }

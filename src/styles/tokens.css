@@ -193,3 +193,7 @@
     --font-size-h3: 18px;
   }
 }
+
+:root {
+  --font-size-xs: 11px;
+}
