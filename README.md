@@ -1,16 +1,45 @@
-# React + Vite
+# Домівка
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Сервіс підбору кота з притулку. Це перша частина роботи: токени, компоненти, шапка й головна сторінка.
 
-Currently, two official plugins are available:
+**Макет у Figma:** <ВСТАВТЕ ПОСИЛАННЯ НА ФАЙЛ lab4>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Запуск
 
-## React Compiler
+```bash
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Після запуску відкрийте http://localhost:5173.
 
-## Expanding the Oxlint configuration
+## Що зроблено
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Токени в `src/styles/tokens.css`: первинні, семантичні (світла й темна тема), компонентні та типографіка.
+- Темна тема перемикається атрибутом `data-theme` на `<html>`, перемикач у шапці.
+- Компоненти `Button`, `Input`, `Logo`, `Stat`, `StepCard`, `CatCard` у `src/shared`.
+- `Button` і `StepCard` приймають `children`, варіанти `Button` задаються властивостями `variant` і `size`.
+- Для кнопки й поля вводу є стани: звичайний, наведення, фокус і вимкнений.
+- Шапка з мобільним меню та перший екран на 1440 і 360 px.
+- Додатково зверстано блоки «Як це працює», «Популярні коти», запрошення пройти тест і підвал.
+
+## Структура
+
+```
+src/
+  styles/     tokens.css, global.css
+  shared/     Button, Input, Logo, Stat, StepCard, CatCard
+  features/   header, hero, how-it-works, popular-cats, test-cta, footer
+  App.jsx
+  main.jsx
+```
+
+Точка перелому для мобільної версії (768px) записана числом у `@media`, бо CSS-змінні там не працюють.
+
+## Відповідність макету
+
+| Десктоп 1440 | Мобільна 360 |
+|---|---|
+| ![Порівняння на десктопі](docs/desktop-compare.png) | ![Порівняння на телефоні](docs/mobile-compare.png) |
+
+**Відхилення від макета:** У шапку додано перемикач теми, якого немає в макеті, бо цього вимагає завдання. На мобільній версії замість порожнього блоку на першому екрані показано фото кота, щоб на сторінці не було заглушок.
