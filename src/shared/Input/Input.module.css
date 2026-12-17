@@ -1,0 +1,11 @@
+.field { display: flex; flex-direction: column; gap: var(--space-8); }
+.input {
+  padding: var(--button-padding-y) var(--space-16);
+  border: var(--border-width) solid var(--border-default);
+  border-radius: var(--button-radius);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font: inherit;
+}
+.input:hover:not(:disabled) { border-color: var(--border-active); }
+.input:disabled { background: var(--bg-muted); cursor: not-allowed; }

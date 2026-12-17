@@ -1,0 +1,6 @@
+.logo {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-logo);
+  color: var(--accent-hover);
+  text-decoration: none;
+}

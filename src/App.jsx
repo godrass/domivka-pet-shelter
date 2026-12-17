@@ -1,11 +1,13 @@
-import { Button } from './shared/Button/Button';
+import { Header } from './features/header/Header';
+import { Hero } from './features/hero/Hero';
 
 export default function App() {
   return (
     <>
-      <Button>Основна</Button>
-      <Button variant="secondary" size="sm">Друга</Button>
-      <Button disabled>Вимкнена</Button>
+      <Header />
+      <Hero />
+      <HowItWorks />
     </>
   );
 }
+import { HowItWorks } from './features/how-it-works/HowItWorks';

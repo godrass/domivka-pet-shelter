@@ -1,31 +1,18 @@
 .button {
-  border: none;
+  border: var(--border-width) solid transparent;
   border-radius: var(--button-radius);
   font: inherit;
+  font-weight: var(--font-weight-semibold);
   cursor: pointer;
 }
-
 .md { padding: var(--button-padding-y) var(--button-padding-x); }
-.sm { padding: var(--button-sm-padding-y) var(--button-sm-padding-x); }
-
-.primary {
-  background: var(--button-primary-bg);
-  color: var(--button-primary-text);
-}
+.sm { padding: var(--button-sm-padding-y) var(--button-sm-padding-x); font-size: var(--font-size-sm); }
+.primary { background: var(--button-primary-bg); color: var(--button-primary-text); }
 .primary:hover:not(:disabled) { background: var(--button-primary-bg-hover); }
-
 .secondary {
   background: var(--button-secondary-bg);
   color: var(--button-secondary-text);
+  border-color: var(--button-secondary-text);
 }
 .secondary:hover:not(:disabled) { background: var(--button-secondary-bg-hover); }
-
-.button:focus-visible {
-  outline: var(--focus-width) solid var(--border-focus);
-  outline-offset: var(--focus-offset);
-}
-
-.button:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
-}
+.button:disabled { opacity: 0.5; cursor: not-allowed; }

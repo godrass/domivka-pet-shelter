@@ -1,0 +1,19 @@
+.card {
+  min-height: var(--step-min-height);
+  padding: var(--space-16);
+  background: var(--card-bg);
+  border: var(--card-border-width) solid var(--card-border);
+  border-radius: var(--radius-12);
+}
+.badge {
+  display: grid;
+  place-items: center;
+  width: var(--step-badge-size);
+  height: var(--step-badge-size);
+  border-radius: var(--radius-10);
+  background: var(--step-badge-bg);
+  color: var(--step-badge-text);
+  font-weight: var(--font-weight-bold);
+}
+.title { margin: var(--space-8) 0 var(--space-4); font-size: var(--font-size-h3); }
+.text { margin: 0; font-size: var(--font-size-sm); color: var(--text-secondary); }

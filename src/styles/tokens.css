@@ -1,3 +1,4 @@
+/* ===== 1. Первинні токени (Primitives) ===== */
 :root {
   --brand-300: #E9B98F;
   --brand-350: #DDA77F;
@@ -49,7 +50,7 @@
   --radius-full: 999px;
 }
 
-/* Семантика, СТ*/
+/* ===== 2. Семантичні токени: світла тема ===== */
 :root {
   color-scheme: light;
 
@@ -79,7 +80,7 @@
   --overlay-scrim: var(--overlay-black-55);
 }
 
-/* ТТ */
+/* ===== Темна тема ===== */
 :root[data-theme="dark"] {
   color-scheme: dark;
 
@@ -109,7 +110,7 @@
   --overlay-scrim: var(--overlay-black-65);
 }
 
-/* Короч токени компонентів */
+/* ===== 3. Токени компонентів (Component) ===== */
 :root {
   --button-group-gap: var(--space-16);
   --button-padding-x: 28px;
@@ -145,7 +146,50 @@
   --tab-underline-width: 3px;
 }
 
+/* ===== Типографіка та розміри (приблизно зі скрінів, звірити з Figma) ===== */
 :root {
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: Inter, system-ui, sans-serif;
+  --font-size-h1: 52px;
+  --font-size-logo: 28px;
+  --font-size-stat: 34px;
+  --font-size-lead: 18px;
+  --font-size-md: 16px;
+  --font-size-sm: 14px;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --line-height-tight: 1.2;
+  --line-height-body: 1.4;
+  --border-width: 1px;
   --focus-width: 2px;
   --focus-offset: 2px;
+  --burger-size: 28px;
+}
+
+/* мобільні значення */
+@media (max-width: 768px) {
+  :root {
+    --font-size-h1: 28px;
+    --font-size-logo: 22px;
+    --font-size-stat: 24px;
+    --font-size-lead: 15px;
+    --font-size-sm: 12px;
+    --nav-height: 48px;
+    --nav-padding-x: var(--space-16);
+  }
+}
+
+:root {
+  --font-size-h2: 32px;
+  --font-size-h3: 20px;
+  --step-badge-size: 36px;
+  --step-min-height: 176px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --font-size-h2: 22px;
+    --font-size-h3: 18px;
+  }
 }
